@@ -250,8 +250,8 @@ var IMAGE_B = "";    // optional photo file, e.g. "earth-house.jpg"
 
 if (VIDEO_ID) {
   var f = document.createElement("iframe");
-  f.src = "https://www.youtube.com/watch?v=x_xo-ziO1yU/" + VIDEO_ID;
-  f.title = "Which Eco-Friendly Material Is Best? Bamboo, Rammed Earth or Hempcrete"; f.allowFullscreen = true;
+  f.src = "https://www.youtube-nocookie.com/embed/" + VIDEO_ID;
+  f.title = "Life-Cycle Assessment video"; f.allowFullscreen = true;
   document.getElementById("video").replaceWith(f);
 }
 [["img1", IMAGE_A, "Concrete skyscraper"], ["img2", IMAGE_B, "Modern rammed-earth house"]].forEach(function (x) {
